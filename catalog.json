@@ -7,9 +7,9 @@
       "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
       "category": "Готови преводи",
       "version": "1.1",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/soc.jpg",
+      "page_url": "/shadow-of-chernobyl.html",
+      "patch_url": "/shadow-of-chernobyl.html",
       "exe_name": "XR_3DA.exe"
     },
     {
@@ -17,9 +17,9 @@
       "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl — Enhanced Edition",
       "category": "Готови преводи",
       "version": "1.1",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/socee.jpg",
+      "page_url": "/shadow-of-chernobyl-enhanced-edition.html",
+      "patch_url": "/shadow-of-chernobyl-enhanced-edition.html",
       "exe_name": "Stalker-SoC.exe"
     },
     {
@@ -27,9 +27,9 @@
       "title": "S.T.A.L.K.E.R.: Clear Sky",
       "category": "Готови преводи",
       "version": "1.1",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/cs.jpg",
+      "page_url": "/clear-sky.html",
+      "patch_url": "/clear-sky.html",
       "exe_name": "xrEngine.exe"
     },
     {
@@ -37,9 +37,9 @@
       "title": "S.T.A.L.K.E.R.: Clear Sky — Enhanced Edition",
       "category": "Готови преводи",
       "version": "1.1",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/csee.jpg",
+      "page_url": "/clear-sky-enhanced-edition.html",
+      "patch_url": "/clear-sky-enhanced-edition.html",
       "exe_name": "Stalker-CS.exe"
     },
     {
@@ -47,9 +47,9 @@
       "title": "S.T.A.L.K.E.R.: Call of Pripyat",
       "category": "Готови преводи",
       "version": "1.1",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/cop.jpg",
+      "page_url": "/call-of-pripyat.html",
+      "patch_url": "/call-of-pripyat.html",
       "exe_name": "Stalker-COP.exe"
     },
     {
@@ -57,9 +57,9 @@
       "title": "S.T.A.L.K.E.R.: Call of Pripyat — Enhanced Edition",
       "category": "Готови преводи",
       "version": "1.1",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/copee.jpg",
+      "page_url": "/call-of-pripyat-enhanced-edition.html",
+      "patch_url": "/call-of-pripyat-enhanced-edition.html",
       "exe_name": "Stalker-COP.exe"
     },
     {
@@ -67,9 +67,9 @@
       "title": "S.T.A.L.K.E.R.: Lost Alpha",
       "category": "Готови преводи",
       "version": "1.1",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/la.png",
+      "page_url": "/lost-alpha.html",
+      "patch_url": "/lost-alpha.html",
       "exe_name": "XR_3DA.exe"
     },
     {
@@ -77,9 +77,9 @@
       "title": "S.T.A.L.K.E.R.: Lost Alpha — Enhanced Edition",
       "category": "Готови преводи",
       "version": "1.1",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/laee.jpg",
+      "page_url": "/lost-alpha-enhanced-edition.html",
+      "patch_url": "/lost-alpha-enhanced-edition.html",
       "exe_name": "XR_3DA.exe"
     },
     {
@@ -87,9 +87,9 @@
       "title": "S.T.A.L.K.E.R.: Call of Chernobyl",
       "category": "Готови преводи",
       "version": "1.0",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/coc.png",
+      "page_url": "/call-of-chernobyl.html",
+      "patch_url": "/call-of-chernobyl.html",
       "exe_name": "Stalker-CoC.exe"
     },
     {
@@ -97,9 +97,9 @@
       "title": "S.T.A.L.K.E.R.: Path in the Mist",
       "category": "Готови преводи",
       "version": "1.1",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/pm.png",
+      "page_url": "/path-in-the-mist.html",
+      "patch_url": "/path-in-the-mist.html",
       "exe_name": "xrEngine.exe"
     },
     {
@@ -107,9 +107,9 @@
       "title": "S.T.A.L.K.E.R.: Lost Alpha DC — Extended Edition",
       "category": "В процес на редакция",
       "version": "1.0-beta",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/ladcee.png",
+      "page_url": "/lost-alpha-dc-extended-edition.html",
+      "patch_url": "/lost-alpha-dc-extended-edition.html",
       "exe_name": "XR_3DA.exe"
     },
     {
@@ -117,9 +117,9 @@
       "title": "S.T.A.L.K.E.R.: Anomaly",
       "category": "В процес на редакция",
       "version": "1.0-beta",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
-      "patch_url": "https://stalker-bg.org",
+      "image": "/images/a.png",
+      "page_url": "/anomaly.html",
+      "patch_url": "/anomaly.html",
       "exe_name": "AnomalyLauncher.exe"
     },
     {
@@ -127,8 +127,8 @@
       "title": "S.T.A.L.K.E.R.: Anomaly Custom",
       "category": "В процес на превод",
       "version": "В превод",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
+      "image": "/images/ac.png",
+      "page_url": "/anomaly-custom.html",
       "patch_url": "",
       "exe_name": ""
     },
@@ -137,8 +137,8 @@
       "title": "S.T.A.L.K.E.R.: Escape from Pripyat",
       "category": "В процес на превод",
       "version": "В превод",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
+      "image": "/images/efp.png",
+      "page_url": "/escape-from-pripyat.html",
       "patch_url": "",
       "exe_name": ""
     },
@@ -147,8 +147,8 @@
       "title": "S.T.A.L.K.E.R.: GAMMA",
       "category": "В процес на превод",
       "version": "В превод",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
+      "image": "/images/g.png",
+      "page_url": "/gamma.html",
       "patch_url": "",
       "exe_name": ""
     },
@@ -157,8 +157,8 @@
       "title": "S.T.A.L.K.E.R.: Народная Солянка OGSR",
       "category": "В процес на превод",
       "version": "В превод",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
+      "image": "/images/ns.png",
+      "page_url": "/narodnaya-solyanka.html",
       "patch_url": "",
       "exe_name": ""
     },
@@ -167,8 +167,8 @@
       "title": "S.T.A.L.K.E.R.: Wind of Time",
       "category": "Преводът не е започнат",
       "version": "Планиран",
-      "image": "https://stalker-bg.org",
-      "page_url": "https://stalker-bg.org",
+      "image": "/images/wot.png",
+      "page_url": "/wind-of-time.html",
       "patch_url": "",
       "exe_name": ""
     }
