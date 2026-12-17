@@ -1,0 +1,166 @@
+{
+  "launcher_version": "1.0.0",
+  "launcher_download_url": "https://github.com",
+  "games": [
+    {
+      "id": "soc",
+      "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
+      "category": "Готови преводи",
+      "version": "1.1",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "XR_3DA.exe"
+    },
+    {
+      "id": "socee",
+      "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl — Enhanced Edition",
+      "category": "Готови преводи",
+      "version": "1.1",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "Stalker-SoC.exe"
+    },
+    {
+      "id": "cs",
+      "title": "S.T.A.L.K.E.R.: Clear Sky",
+      "category": "Готови преводи",
+      "version": "1.1",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "xrEngine.exe"
+    },
+    {
+      "id": "csee",
+      "title": "S.T.A.L.K.E.R.: Clear Sky — Enhanced Edition",
+      "category": "Готови преводи",
+      "version": "1.1",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "Stalker-CS.exe"
+    },
+    {
+      "id": "cop",
+      "title": "S.T.A.L.K.E.R.: Call of Pripyat",
+      "category": "Готови преводи",
+      "version": "1.1",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "Stalker-COP.exe"
+    },
+    {
+      "id": "copee",
+      "title": "S.T.A.L.K.E.R.: Call of Pripyat — Enhanced Edition",
+      "category": "Готови преводи",
+      "version": "1.1",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "Stalker-COP.exe"
+    },
+    {
+      "id": "la",
+      "title": "S.T.A.L.K.E.R.: Lost Alpha",
+      "category": "Готови преводи",
+      "version": "1.1",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "XR_3DA.exe"
+    },
+    {
+      "id": "laee",
+      "title": "S.T.A.L.K.E.R.: Lost Alpha — Enhanced Edition",
+      "category": "Готови преводи",
+      "version": "1.1",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "XR_3DA.exe"
+    },
+    {
+      "id": "coc",
+      "title": "S.T.A.L.K.E.R.: Call of Chernobyl",
+      "category": "Готови преводи",
+      "version": "1.0",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "Stalker-CoC.exe"
+    },
+    {
+      "id": "pm",
+      "title": "S.T.A.L.K.E.R.: Path in the Mist",
+      "category": "Готови преводи",
+      "version": "1.1",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "xrEngine.exe"
+    },
+    {
+      "id": "ladcee",
+      "title": "S.T.A.L.K.E.R.: Lost Alpha DC — Extended Edition",
+      "category": "В процес на редакция",
+      "version": "1.0-beta",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "XR_3DA.exe"
+    },
+    {
+      "id": "anomaly",
+      "title": "S.T.A.L.K.E.R.: Anomaly",
+      "category": "В процес на редакция",
+      "version": "1.0-beta",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "https://stalker-bg.org",
+      "exe_name": "AnomalyLauncher.exe"
+    },
+    {
+      "id": "ac",
+      "title": "S.T.A.L.K.E.R.: Anomaly Custom",
+      "category": "В процес на превод",
+      "version": "В превод",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "",
+      "exe_name": ""
+    },
+    {
+      "id": "efp",
+      "title": "S.T.A.L.K.E.R.: Escape from Pripyat",
+      "category": "В процес на превод",
+      "version": "В превод",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "",
+      "exe_name": ""
+    },
+    {
+      "id": "gamma",
+      "title": "S.T.A.L.K.E.R.: GAMMA",
+      "category": "В процес на превод",
+      "version": "В превод",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "",
+      "exe_name": ""
+    },
+    {
+      "id": "ns",
+      "title": "S.T.A.L.K.E.R.: Народная Солянка OGSR",
+      "category": "В процес на превод",
+      "version": "В превод",
+      "image": "https://stalker-bg.org",
+      "page_url": "https://stalker-bg.org",
+      "patch_url": "",
+      "exe_name": ""
+    }
+  ]
+}
