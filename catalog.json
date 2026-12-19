@@ -51,12 +51,16 @@
       "id": "csee",
       "title": "S.T.A.L.K.E.R.: Clear Sky — Enhanced Edition",
       "category": "Готови преводи",
-      "version": "1.1",
+      "version": "Финален превод",
       "order": 4,
       "image": "/images/csee.jpg",
       "page_url": "/clear-sky-enhanced-edition.html",
-      "patch_url": "/clear-sky-enhanced-edition.html",
-      "exe_name": "Stalker-CS.exe"
+      "patch_url": "https://github.com/Heinrich215/Heinrich215.github.io/releases/download/csee-final/S.T.A.L.K.E.R.Clear.Sky.BG.Final.exe",
+      "game_download_url": "https://pb.wtf/game/406640/",
+      "exe_name": "Stalker-CS.exe",
+      "size": "—",
+      "updated": "19.12.2026",
+      "compatibility": "SEREGA-LUS"
     },
     {
       "id": "cop",
