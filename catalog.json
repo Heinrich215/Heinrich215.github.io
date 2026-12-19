@@ -6,7 +6,7 @@
       "id": "soc",
       "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl",
       "category": "Готови преводи",
-      "version": "Финална версия",
+      "version": "Финален превод",
       "order": 1,
       "image": "/images/soc.jpg",
       "page_url": "/shadow-of-chernobyl.html",
@@ -21,12 +21,16 @@
       "id": "socee",
       "title": "S.T.A.L.K.E.R.: Shadow of Chernobyl — Enhanced Edition",
       "category": "Готови преводи",
-      "version": "1.1",
+      "version": "Финален превод",
       "order": 2,
       "image": "/images/socee.jpg",
       "page_url": "/shadow-of-chernobyl-enhanced-edition.html",
-      "patch_url": "/shadow-of-chernobyl-enhanced-edition.html",
-      "exe_name": "Stalker-SoC.exe"
+      "patch_url": "https://github.com/Heinrich215/Heinrich215.github.io/releases/download/socee-final/S.T.A.L.K.E.R.Shadow.of.Chernobyl.EE.BG.Final.exe",
+      "game_download_url": "https://pb.wtf/game/406640/",
+      "exe_name": "Stalker-SoC.exe",
+      "size": "—",
+      "updated": "19.12.2026",
+      "compatibility": "—"
     },
     {
       "id": "cs",
