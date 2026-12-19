@@ -141,12 +141,16 @@
       "id": "pm",
       "title": "S.T.A.L.K.E.R.: Path in the Mist",
       "category": "Готови преводи",
-      "version": "1.1",
+      "version": "Финален превод",
       "order": 10,
       "image": "/images/pm.png",
       "page_url": "/path-in-the-mist.html",
-      "patch_url": "/path-in-the-mist.html",
-      "exe_name": "xrEngine.exe"
+      "patch_url": "https://github.com/Heinrich215/Heinrich215.github.io/releases/download/pm-final/STALKER.Path.in.the.Mist.BG.Final.exe",
+      "game_download_url": "https://stalkerportaal.ru/load/zov_pripjati_repack/put-vo-mgle-repack-ot-serega-lus/135-1-0-2111",
+      "exe_name": "xrEngine.exe",
+      "size": "—",
+      "updated": "19.12.2026",
+      "compatibility": "SEREGA-LUS + PATCH 1.08.0"
     },
     {
       "id": "ladcee",
