@@ -1,0 +1,330 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background: #111;
+    color: #d6d6d6;
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    min-height: 55vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
+    background-color: #0a0a0a;
+    background-image:
+        radial-gradient(ellipse at 20% 30%, rgba(50,45,35,0.7) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 70%, rgba(40,35,25,0.7) 0%, transparent 60%),
+        radial-gradient(ellipse at 50% 50%, rgba(25,22,15,0.8) 0%, transparent 75%),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='250'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.28 0 0 0 0 0.15 0 0 0 0.35 0'/%3E%3C/filter%3E%3Crect width='250' height='250' filter='url(%23n)'/%3E%3C/svg%3E");
+    background-blend-mode: overlay, overlay, overlay, normal;
+    border-bottom: 2px solid #6d6d35;
+}
+
+.hero {
+    max-width: 900px;
+}
+
+.stalker-logo {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    margin: 0 auto 25px auto;
+    filter:
+        drop-shadow(0 0 20px rgba(194, 122, 28, 0.30))
+        drop-shadow(0 0 50px rgba(150, 80, 10, 0.18));
+}
+
+.hero h2 {
+    font-size: clamp(20px, 3vw, 30px);
+    font-weight: normal;
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    color: #bbb;
+    font-size: 17px;
+}
+
+nav {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: rgba(10,10,10,0.96);
+    border-bottom: 1px solid #444;
+    padding: 15px;
+    text-align: center;
+}
+
+nav a {
+    color: #aaa;
+    text-decoration: none;
+    margin: 0 15px;
+    font-size: 15px;
+}
+
+nav a:hover {
+    color: #d8d89b;
+}
+
+section {
+    max-width: 1100px;
+    margin: auto;
+    padding: 70px 25px;
+}
+
+section h2 {
+    color: #d8d89b;
+    font-size: 32px;
+    margin-bottom: 25px;
+    border-left: 4px solid #77773b;
+    padding-left: 15px;
+}
+
+section p {
+    color: #aaa;
+    font-size: 17px;
+    margin-bottom: 15px;
+}
+
+.game-category {
+    margin-top: 45px;
+}
+
+.game-category h3 {
+    color: #d0d08b;
+    font-size: 24px;
+    margin-bottom: 10px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 10px;
+}
+
+.game-category > p {
+    font-size: 15px;
+    margin-bottom: 20px;
+}
+
+.game-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 18px;
+}
+
+.game-card {
+    display: block;
+    background: #1a1a1a;
+    border: 1px solid #333;
+    text-decoration: none;
+    color: #bbb;
+    transition: 0.3s;
+    overflow: hidden;
+    border-radius: 3px;
+    position: relative;
+}
+
+.game-card:hover {
+    border-color: #77773b;
+    transform: translateY(-4px) scale(1.03);
+    box-shadow:
+        0 0 20px rgba(194, 122, 28, 0.35),
+        0 0 40px rgba(150, 80, 10, 0.20);
+    color: #d8d89b;
+}
+
+.game-card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    aspect-ratio: 2 / 3;
+    object-fit: cover;
+    border-bottom: 1px solid #333;
+}
+
+.game-card-title {
+    padding: 12px 15px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #d8d89b;
+    text-align: center;
+    background: #1a1a1a;
+}
+
+.game-card:hover .game-card-title {
+    color: #e8e8a8;
+}
+
+.game-item {
+    background: #1a1a1a;
+    border: 1px solid #333;
+    padding: 15px 18px;
+    color: #bbb;
+    transition: 0.2s;
+}
+
+.game-item:hover {
+    border-color: #77773b;
+    color: #d8d89b;
+    transform: translateY(-2px);
+}
+
+.button {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 25px;
+    background: #77773b;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.button:hover {
+    background: #a0a060;
+}
+
+footer {
+    text-align: center;
+    padding: 40px 20px 30px 20px;
+    color: #666;
+    font-size: 13px;
+    border-top: 1px solid #292929;
+    background: #0d0d0d;
+}
+
+footer .disclaimer {
+    max-width: 900px;
+    margin: 0 auto 20px auto;
+    color: #777;
+    font-size: 12px;
+    line-height: 1.7;
+    padding: 15px 20px;
+    background: #161616;
+    border: 1px solid #292929;
+    border-radius: 3px;
+    text-align: left;
+}
+
+footer .disclaimer strong {
+    color: #999;
+}
+
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 5px 8px;
+    }
+}
+
+.version-info {
+    background: #161616;
+    border-left: 3px solid #77773b;
+    padding: 12px 18px;
+    margin: 15px 0;
+    color: #bbb;
+    font-size: 15px;
+}
+
+.version-info strong {
+    color: #d8d89b;
+    display: block;
+    margin-bottom: 5px;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.version-info em {
+    color: #d8d89b;
+    font-style: italic;
+}
+
+.important-note {
+    background: #1a1410;
+    border: 1px solid #5a3a1a;
+    border-left: 4px solid #c8862a;
+    padding: 20px 25px;
+    margin: 25px 0;
+    border-radius: 3px;
+}
+
+.important-note h4 {
+    color: #d8a050;
+    font-size: 18px;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    border-bottom: 1px solid #5a3a1a;
+    padding-bottom: 10px;
+}
+
+.important-note p {
+    color: #bbb;
+    font-size: 15px;
+    margin-bottom: 12px;
+    line-height: 1.7;
+}
+
+.important-note em {
+    color: #d8d89b;
+    font-style: italic;
+}
+
+.final-thanks,
+section .final-thanks {
+    text-align: center;
+    color: #d8d89b;
+    font-style: italic;
+    font-size: 20px;
+    margin-top: 30px;
+    padding: 15px;
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+}
+
+.discord-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    width: 100%;
+    max-width: 500px;
+    margin: 25px auto 0 auto;
+    padding: 18px 30px;
+    background: #5865F2;
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    transition: 0.25s;
+    box-shadow: 0 4px 15px rgba(88, 101, 242, 0.35);
+}
+
+.discord-btn:hover {
+    background: #4752c4;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(88, 101, 242, 0.55);
+}
+
+.discord-icon {
+    font-size: 22px;
+}
+
+#kontakt {
+    text-align: center;
+}
+
+#kontakt p {
+    text-align: left;
+}
