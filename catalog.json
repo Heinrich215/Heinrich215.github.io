@@ -96,12 +96,16 @@
       "id": "la",
       "title": "S.T.A.L.K.E.R.: Lost Alpha",
       "category": "Готови преводи",
-      "version": "1.1",
+      "version": "Финален превод",
       "order": 7,
       "image": "/images/la.png",
       "page_url": "/lost-alpha.html",
-      "patch_url": "/lost-alpha.html",
-      "exe_name": "XR_3DA.exe"
+      "patch_url": "https://github.com/Heinrich215/Heinrich215.github.io/releases/download/la-final/S.T.A.L.K.E.R.Lost.Alpha.DC.BG.Final.exe",
+      "game_download_url": "https://stalkerportaal.ru/load/globalnye/lost-alpha-14007-developer39s-cut-final/102-1-0-1957",
+      "exe_name": "XR_3DA.exe",
+      "size": "—",
+      "updated": "19.12.2026",
+      "compatibility": "SEREGA-LUS"
     },
     {
       "id": "laee",
