@@ -126,12 +126,16 @@
       "id": "coc",
       "title": "S.T.A.L.K.E.R.: Call of Chernobyl",
       "category": "Готови преводи",
-      "version": "1.0",
+      "version": "Финален превод",
       "order": 9,
       "image": "/images/coc.png",
       "page_url": "/call-of-chernobyl.html",
-      "patch_url": "/call-of-chernobyl.html",
-      "exe_name": "Stalker-CoC.exe"
+      "patch_url": "https://github.com/Heinrich215/Heinrich215.github.io/releases/download/coc-final/S.T.A.L.K.E.R.Call.of.Chernobyl.Modded.BG.Final.exe",
+      "game_download_url": "https://www.moddb.com/addons/maxs-stalker-call-of-chernobyl-v15b-r7-x64-fully-modded",
+      "exe_name": "Stalker-CoC.exe",
+      "size": "—",
+      "updated": "19.12.2026",
+      "compatibility": "Max's Fully Modded (BigMaxOne)"
     },
     {
       "id": "pm",
