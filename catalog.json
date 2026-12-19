@@ -81,12 +81,16 @@
       "id": "copee",
       "title": "S.T.A.L.K.E.R.: Call of Pripyat — Enhanced Edition",
       "category": "Готови преводи",
-      "version": "1.1",
+      "version": "Финален превод",
       "order": 6,
       "image": "/images/copee.jpg",
       "page_url": "/call-of-pripyat-enhanced-edition.html",
-      "patch_url": "/call-of-pripyat-enhanced-edition.html",
-      "exe_name": "Stalker-COP.exe"
+      "patch_url": "https://github.com/Heinrich215/Heinrich215.github.io/releases/download/copee-final/S.T.A.L.K.E.R.Call.of.Pripyat.EE.BG.Final.exe",
+      "game_download_url": "https://pb.wtf/game/406640/",
+      "exe_name": "Stalker-COP.exe",
+      "size": "—",
+      "updated": "19.12.2026",
+      "compatibility": "SEREGA-LUS"
     },
     {
       "id": "la",
