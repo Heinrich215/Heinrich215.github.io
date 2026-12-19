@@ -14,7 +14,7 @@
       "game_download_url": "https://gogunlocked.com/s-t-a-l-k-e-r-shadow-of-chernobyl-free-download/",
       "exe_name": "XR_3DA.exe",
       "size": "—",
-      "updated": "01.10.2026",
+      "updated": "19.12.2026",
       "compatibility": "ViTALiTY"
     },
     {
@@ -30,18 +30,22 @@
       "exe_name": "Stalker-SoC.exe",
       "size": "—",
       "updated": "19.12.2026",
-      "compatibility": "—"
+      "compatibility": "SEREGA-LUS"
     },
     {
       "id": "cs",
       "title": "S.T.A.L.K.E.R.: Clear Sky",
       "category": "Готови преводи",
-      "version": "1.1",
+      "version": "Финален превод",
       "order": 3,
       "image": "/images/cs.jpg",
       "page_url": "/clear-sky.html",
-      "patch_url": "/clear-sky.html",
-      "exe_name": "xrEngine.exe"
+      "patch_url": "https://github.com/Heinrich215/Heinrich215.github.io/releases/download/cs-final/S.T.A.L.K.E.R.Clear.Sky.BG.Final.exe",
+      "game_download_url": "https://gogunlocked.com/s-t-a-l-k-e-r-clear-sky-free-download/",
+      "exe_name": "xrEngine.exe",
+      "size": "—",
+      "updated": "19.12.2026",
+      "compatibility": "RELOADED"
     },
     {
       "id": "csee",
