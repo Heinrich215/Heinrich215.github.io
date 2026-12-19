@@ -187,7 +187,6 @@
             CATEGORIES.forEach(category => {
                 const games = data.games
                     .filter(game => game.category === category)
-                    .sort((a, b) => (a.order || 0) - (b.order || 0));
 
                 if (games.length === 0) return;
 
