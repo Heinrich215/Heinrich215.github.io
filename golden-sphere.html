@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>S.T.A.L.K.E.R.: Golden Sphere — OGSR — Българска локализация</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #111;
+            color: #d6d6d6;
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+        }
+
+        header {
+            padding: 40px 20px;
+            background-color: #0a0a0a;
+            background-image:
+                radial-gradient(ellipse at 20% 30%, rgba(50,45,35,0.7) 0%, transparent 60%),
+                radial-gradient(ellipse at 80% 70%, rgba(40,35,25,0.7) 0%, transparent 60%),
+                radial-gradient(ellipse at 50% 50%, rgba(25,22,15,0.8) 0%, transparent 75%),
+                url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='250' height='250'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.35 0 0 0 0 0.28 0 0 0 0 0.15 0 0 0 0.35 0'/%3E%3C/filter%3E%3Crect width='250' height='250' filter='url(%23n)'/%3E%3C/svg%3E");
+            background-blend-mode: overlay, overlay, overlay, normal;
+            border-bottom: 2px solid #6d6d35;
+            text-align: center;
+        }
+
+        .back-link {
+            display: inline-block;
+            color: #aaa;
+            text-decoration: none;
+            font-size: 14px;
+            margin-bottom: 25px;
+            border: 1px solid #444;
+            padding: 6px 14px;
+            border-radius: 3px;
+            transition: 0.2s;
+        }
+
+        .back-link:hover {
+            color: #d8d89b;
+            border-color: #77773b;
+        }
+
+        header h1 {
+            font-size: clamp(22px, 3.5vw, 36px);
+            color: #d8d89b;
+            font-weight: bold;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        nav {
+            position: sticky;
+            top: 0;
+            z-index: 10;
+            background: rgba(10,10,10,0.96);
+            border-bottom: 1px solid #444;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: #aaa;
+            text-decoration: none;
+            margin: 0 15px;
+            font-size: 15px;
+        }
+
+        nav a:hover {
+            color: #d8d89b;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: auto;
+            padding: 50px 25px;
+        }
+
+        .game-header {
+            display: flex;
+            gap: 30px;
+            align-items: flex-start;
+            margin-bottom: 45px;
+            flex-wrap: wrap;
+        }
+
+        .game-cover {
+            flex: 0 0 280px;
+            background: #1a1a1a;
+            border: 1px solid #333;
+            overflow: hidden;
+            border-radius: 12px;
+        }
+
+        .game-cover img {
+            display: block;
+            width: 100%;
+            height: auto;
+        }
+
+        .game-info {
+            flex: 1;
+            min-width: 280px;
+        }
+
+        .game-info h2 {
+            color: #d8d89b;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .game-description {
+            color: #bbb;
+            font-size: 15px;
+            margin-bottom: 20px;
+        }
+
+        .game-description p {
+            margin-bottom: 12px;
+        }
+
+        .game-description strong {
+            color: #d8d89b;
+            display: block;
+            margin-bottom: 3px;
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        .meta-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 10px;
+            margin-top: 20px;
+        }
+
+        .meta-item {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            padding: 12px 15px;
+            border-radius: 3px;
+        }
+
+        .meta-item .label {
+            color: #777;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 4px;
+        }
+
+        .meta-item .value {
+            color: #d8d89b;
+            font-size: 15px;
+            font-weight: bold;
+        }
+
+        .status {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 3px;
+            font-size: 13px;
+            font-weight: bold;
+            letter-spacing: 1px;
+        }
+
+        .status-ready {
+            background: rgba(80, 140, 60, 0.2);
+            color: #90c070;
+            border: 1px solid #4a7a30;
+        }
+
+        section {
+            margin-bottom: 45px;
+        }
+
+        section h3 {
+            color: #d0d08b;
+            font-size: 22px;
+            margin-bottom: 18px;
+            border-left: 4px solid #77773b;
+            padding-left: 12px;
+        }
+
+        section p, section li {
+            color: #bbb;
+            font-size: 16px;
+            margin-bottom: 10px;
+        }
+
+        section ol, section ul {
+            padding-left: 25px;
+        }
+
+        section ol li, section ul li {
+            margin-bottom: 8px;
+        }
+
+        .install-steps {
+            background: #161616;
+            border: 1px solid #333;
+            border-left: 4px solid #77773b;
+            padding: 20px 25px;
+            border-radius: 3px;
+        }
+
+        .team-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 12px;
+        }
+
+        .team-member {
+            background: #1a1a1a;
+            border: 1px solid #333;
+            padding: 15px;
+            border-radius: 3px;
+        }
+
+        .team-member .role {
+            color: #777;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .team-member .name {
+            color: #d8d89b;
+            font-size: 16px;
+            font-weight: bold;
+        }
+
+        .download-buttons {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            margin-top: 20px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            text-decoration: none;
+            font-weight: bold;
+            font-size: 16px;
+            letter-spacing: 1px;
+            border-radius: 3px;
+            transition: 0.2s;
+            border: 2px solid transparent;
+            text-align: center;
+            min-width: 220px;
+        }
+
+        .btn-translation {
+            background: #77773b;
+            color: #111;
+        }
+
+        .btn-translation:hover {
+            background: #a0a060;
+            transform: translateY(-2px);
+        }
+
+        .btn-game {
+            background: transparent;
+            color: #d8d89b;
+            border: 2px solid #77773b;
+        }
+
+        .btn-game:hover {
+            background: #77773b;
+            color: #111;
+            transform: translateY(-2px);
+        }
+
+        .btn-note {
+            display: block;
+            color: #666;
+            font-size: 12px;
+            margin-top: 8px;
+            font-style: italic;
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 20px 30px 20px;
+            color: #666;
+            font-size: 13px;
+            border-top: 1px solid #292929;
+            background: #0d0d0d;
+        }
+
+        footer .disclaimer {
+            max-width: 900px;
+            margin: 0 auto 20px auto;
+            color: #777;
+            font-size: 12px;
+            line-height: 1.7;
+            padding: 15px 20px;
+            background: #161616;
+            border: 1px solid #292929;
+            border-radius: 3px;
+            text-align: left;
+        }
+
+        footer .disclaimer strong {
+            color: #999;
+        }
+
+        @media (max-width: 600px) {
+            nav a {
+                display: inline-block;
+                margin: 5px 8px;
+            }
+
+            .game-cover {
+                flex: 0 0 100%;
+                aspect-ratio: 16 / 9;
+            }
+
+            .btn {
+                width: 100%;
+            }
+        }
+
+        code {
+            background: #2a2a2a;
+            color: #d8d89b;
+            padding: 2px 6px;
+            border-radius: 3px;
+            font-family: Consolas, Monaco, "Courier New", monospace;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <a href="index.html" class="back-link">← Назад към началната страница</a>
+    <h1>S.T.A.L.K.E.R.: Golden Sphere — OGSR</h1>
+</header>
+
+<nav>
+    <a href="index.html">Начало</a>
+    <a href="index.html#za-proekta">За проекта</a>
+    <a href="index.html#igri">Игри</a>
+    <a href="index.html#kontakt">Контакти</a>
+</nav>
+
+<main>
+
+    <div class="game-header">
+        <div class="game-cover">
+            <img src="images/gs.jpg" alt="S.T.A.L.K.E.R.: Golden Sphere — OGSR">
+        </div>
+
+        <div class="game-info">
+            <h2>Golden Sphere — OGSR (Златното кълбо)</h2>
+
+            <div class="game-description">
+                <p><strong>Сюжет и концепция:</strong> S.T.A.L.K.E.R.: Golden Sphere — OGSR е осъвременената версия на една от най-мистериозните и атмосферни сюжетни модификации, вдъхновена директно от романа „Пикник край пътя“ на братя Стругацки. Действието се развива през 2008 г., в ранните дни на Зоната – време, когато тя все още е слабо проучена, няма масови групировки като „Дълг“ и „Свобода“, а малцината сталкери са истински първооткриватели. Вместо на мащабни престрелки и война между фракции, тук акцентът е върху мистиката, разкриването на скрити тайни и оцеляването в една напълно непозната и враждебна среда.</p>
+
+                <p><strong>Главен герой:</strong> Играчът влиза в ролята на Жекан – млад авантюрист със собствена скрита цел, който пристига в Зоната не за да следва установените правила, а за да прокара свой собствен път. Воден от любопитство и амбиция, той тръгва към дълбините на забранената територия в търсене на легендарния „Изпълнител на желания“ (Златното кълбо) и редки, необясними артефакти, разчитайки единствено на своята наблюдателност и съобразителност.</p>
+
+                <p><strong>Основна мисия:</strong> Това, което започва като дръзко търсене на митичен артефакт, бързо се превръща в борба за физическо и психическо оцеляване. Пренесена върху модерния 64-битов OGSR енджин, играта ще изправи Жекан пред невидими капани, паранормални явления, призраци и смъртоносни аномални зони, които не се решават само с оръжие. Играчът ще трябва да разчита стари записки, да решава сложни загадки, да използва необичайни предмети като кукли-помощници и да взема морални избори, които директно променят неговата карма, късмета му и финала на самата история.</p>
+            </div>
+
+            <div class="meta-grid">
+                <div class="meta-item">
+                    <span class="label">Статус</span>
+                    <span class="status status-ready">ГОТОВ ПРЕВОД</span>
+                </div>
+                <div class="meta-item">
+                    <span class="label">Версия</span>
+                    <span class="value">Финален превод</span>
+                </div>
+                <div class="meta-item">
+                    <span class="label">Дата</span>
+                    <span class="value">19.12.2026 г.</span>
+                </div>
+                <div class="meta-item">
+                    <span class="label">Съвместимост</span>
+                    <span class="value">SEREGA-LUS</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section>
+        <h3>Стъпки за инсталация</h3>
+        <div class="install-steps">
+            <ol>
+                <li>Изтеглете и инсталирайте играта от бутона по-долу.</li>
+                <li>Изтеглете пача от бутона по-долу.</li>
+                <li>Инсталирайте пач-а в инсталационната папка на играта. <strong>Важно!</strong> <code>При инсталирането проверете пътя към инсталационната папка на играта.</code></li>
+                <li>Стартирайте играта — преводът трябва да е активен.</li>
+            </ol>
+        </div>
+    </section>
+
+    <section>
+        <h3>Екип по превода</h3>
+        <div class="team-grid">
+            <div class="team-member">
+                <span class="role">Преводач</span>
+                <span class="name">Калин Каменов a.k.a. Heinrich</span>
+            </div>
+            <div class="team-member">
+                <span class="role">Редактор</span>
+                <span class="name">Калин Каменов a.k.a. Heinrich</span>
+            </div>
+            <div class="team-member">
+                <span class="role">Тестер</span>
+                <span class="name">Калин Каменов a.k.a. Heinrich</span>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <h3>Изтегляне</h3>
+        <p>
+            Можете да изтеглите само българския превод, ако вече имате играта.
+            Ако все още не притежавате играта, можете да я свалите от външен сайт (виж втория бутон).
+        </p>
+
+        <div class="download-buttons">
+            <a href="https://github.com/Heinrich215/Heinrich215.github.io/releases/download/gs-final/STALKER.Golden.Sphere.BG.Final.exe" class="btn btn-translation" target="_blank">
+                📥 ИЗТЕГЛИ ПРЕВОДА
+            </a>
+            <a href="https://pb.wtf/game/370555/" class="btn btn-game" target="_blank" rel="noopener noreferrer">
+                🎮 СВАЛИ ИГРАТА (външен сайт)
+            </a>
+        </div>
+        <span class="btn-note">
+            „Свали играта" отваря външен сайт в нов таб. Аз не хоствам самата игра.
+        </span>
+    </section>
+
+</main>
+
+<footer>
+    <div class="disclaimer">
+        <strong>Дисклеймър:</strong> Този сайт предоставя само български преводи на игрите
+        от поредицата S.T.A.L.K.E.R. Всички права върху оригиналните игри принадлежат
+        на техните автори (GSC Game World). Линковете за изтегляне на игрите сочат към
+        външни сайтове и не се хостват на този домейн.
+    </div>
+    <div class="disclaimer">
+        <strong>Disclaimer:</strong> This website provides only Bulgarian translations
+        for the S.T.A.L.K.E.R. game series. All rights to the original games belong to
+        their authors (GSC Game World). Download links for the games point to external
+        websites and are not hosted on this domain.
+    </div>
+    © 2026 Калин Каменов a.k.a. Heinrich — S.T.A.L.K.E.R. Българска локализация
+</footer>
+
+</body>
+</html>
