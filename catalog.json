@@ -192,6 +192,17 @@
       "page_url": "/wind-of-time.html",
       "patch_url": "",
       "exe_name": ""
+    },
+    {
+      "id": "test",
+      "title": "ТЕСТОВА ИГРА — да се изтрие",
+      "category": "Готови преводи",
+      "version": "1.0",
+      "order": 99,
+      "image": "/images/soc.jpg",
+      "page_url": "/index.html",
+      "patch_url": "",
+      "exe_name": ""
     }
   ]
 }
