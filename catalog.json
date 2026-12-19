@@ -66,12 +66,16 @@
       "id": "cop",
       "title": "S.T.A.L.K.E.R.: Call of Pripyat",
       "category": "Готови преводи",
-      "version": "1.1",
+      "version": "Финален превод",
       "order": 5,
       "image": "/images/cop.jpg",
       "page_url": "/call-of-pripyat.html",
-      "patch_url": "/call-of-pripyat.html",
-      "exe_name": "Stalker-COP.exe"
+      "patch_url": "https://github.com/Heinrich215/Heinrich215.github.io/releases/download/cop-final/S.T.A.L.K.E.R.Call.of.Pripyat.BG.Final.exe",
+      "game_download_url": "https://gogunlocked.com/s-t-a-l-k-e-r-call-of-pripyat-free-download/",
+      "exe_name": "Stalker-COP.exe",
+      "size": "—",
+      "updated": "19.12.2026",
+      "compatibility": "Razor1911"
     },
     {
       "id": "copee",
