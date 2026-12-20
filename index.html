@@ -159,9 +159,6 @@
                     заради самия обем, както и граматични, правописни или пунктуационни грешки.
                     Ако забележите такива — ще се радваме да ги докладвате.
                 </p>
-            `
-        },
-                </div>
                 <p class="final-thanks">
                     Благодаря за вниманието и успех на всички сталкери в Зоната!
                 </p>
@@ -211,7 +208,7 @@
 
             CATEGORIES.forEach(category => {
                 const games = data.games
-                    .filter(game => game.category === category)
+                    .filter(game => game.category === category);
 
                 if (games.length === 0) return;
 
