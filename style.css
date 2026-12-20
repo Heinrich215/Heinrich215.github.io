@@ -328,3 +328,30 @@ section .final-thanks {
 #kontakt p {
     text-align: left;
 }
+.launcher-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 16px 32px;
+    background: #c8741c;
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 17px;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    transition: 0.25s;
+    box-shadow: 0 4px 15px rgba(200, 116, 28, 0.35);
+}
+
+.launcher-btn:hover {
+    background: #e08a2c;
+    transform: translateY(-3px);
+    box-shadow: 0 6px 25px rgba(200, 116, 28, 0.55);
+}
+
+.launcher-icon {
+    font-size: 22px;
+}
