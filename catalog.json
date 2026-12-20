@@ -1,6 +1,6 @@
 {
-  "launcher_version": "1.0.0",
-  "launcher_download_url": "https://github.com/Heinrich215/Heinrich215.github.io/releases",
+  "launcher_version": "1.0beta",
+  "launcher_download_url": "https://github.com/Heinrich215/Heinrich215.github.io/releases/download/launcher-v1.0beta/S.T.A.L.K.E.R.BG.Localisation_v1.0beta.exe",
   "games": [
     {
       "id": "soc",
