@@ -321,13 +321,6 @@ section .final-thanks {
     font-size: 22px;
 }
 
-#kontakt {
-    text-align: center;
-}
-
-#kontakt p {
-    text-align: left;
-}
 .launcher-btn {
     display: inline-flex;
     align-items: center;
