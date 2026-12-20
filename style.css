@@ -329,36 +329,35 @@ section .final-thanks {
     text-align: left;
 }
 .launcher-btn {
-    position: relative;
     display: inline-flex;
     align-items: center;
     justify-content: center;
     gap: 12px;
     margin-top: 30px;
     padding: 16px 32px;
-    background: #c47408 url("images/btn-texture.png") center/cover no-repeat;
+    background: linear-gradient(180deg, #d48214 0%, #b8650c 50%, #8a4a08 100%);
     color: #111;
     text-decoration: none;
     font-weight: bold;
     font-size: 17px;
     letter-spacing: 1px;
     border-radius: 8px;
+    border: 1px solid #5a3005;
     transition: 0.25s;
     box-shadow:
         0 4px 15px rgba(196, 116, 8, 0.35),
-        inset 0 1px 0 rgba(255, 200, 120, 0.35),
-        inset 0 -2px 0 rgba(40, 26, 16, 0.45);
-    text-shadow: 0 1px 0 rgba(255, 200, 120, 0.25);
-    overflow: hidden;
+        inset 0 1px 0 rgba(255, 200, 120, 0.4),
+        inset 0 -2px 0 rgba(40, 26, 16, 0.5);
+    text-shadow: 0 1px 0 rgba(255, 220, 150, 0.3);
 }
 
 .launcher-btn:hover {
     transform: translateY(-3px);
+    background: linear-gradient(180deg, #e6921c 0%, #c8740e 50%, #9a5409 100%);
     box-shadow:
         0 6px 25px rgba(196, 116, 8, 0.55),
-        inset 0 1px 0 rgba(255, 200, 120, 0.45),
-        inset 0 -2px 0 rgba(40, 26, 16, 0.55);
-    filter: brightness(1.08);
+        inset 0 1px 0 rgba(255, 220, 150, 0.5),
+        inset 0 -2px 0 rgba(40, 26, 16, 0.6);
 }
 
 .launcher-icon {
