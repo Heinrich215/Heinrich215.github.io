@@ -176,7 +176,11 @@
       "image": "/images/ladcee.png",
       "page_url": "/lost-alpha-dc-extended-edition.html",
       "patch_url": "/lost-alpha-dc-extended-edition.html",
-      "exe_name": "XR_3DA.exe"
+      "game_download_url": "https://pb.wtf/game/369473/",
+      "exe_name": "xrEngine.exe",
+      "size": "—",
+      "updated": "22.12.2026",
+      "compatibility": "SEREGA-LUS"
     },
     {
       "id": "anomaly",
@@ -185,9 +189,13 @@
       "version": "1.0-beta",
       "order": 13,
       "image": "/images/a.png",
-      "page_url": "https://stalker-world.ru/load/torrent_mody/stalker_anomaly_1_5_3_repack_pc/12-1-0-842",
+      "page_url": "/anomaly.html",
       "patch_url": "/anomaly.html",
-      "exe_name": "AnomalyLauncher.exe"
+      "game_download_url": "https://stalker-world.ru/load/torrent_mody/stalker_anomaly_1_5_3_repack_pc/12-1-0-842",
+      "exe_name": "AnomalyLauncher.exe",
+      "size": "—",
+      "updated": "22.12.2026",
+      "compatibility": "Anubis"
     },
     {
       "id": "ac",
@@ -196,20 +204,28 @@
       "version": "В превод",
       "order": 14,
       "image": "/images/ac.png",
-      "page_url": "https://ap-pro.ru/forums/topic/4544-anomaly-custom",
-      "patch_url": "",
-      "exe_name": ""
+      "page_url": "/anomaly.html",
+      "patch_url": "/anomaly.html",
+      "game_download_url": "https://ap-pro.ru/forums/topic/4544-anomaly-custom",
+      "exe_name": "AnomalyLauncher.exe",
+      "size": "—",
+      "updated": "22.12.2026",
+      "compatibility": "DEX-Team"
     },
     {
       "id": "efp",
       "title": "S.T.A.L.K.E.R.: Escape from Pripyat",
       "category": "В процес на превод",
-      "version": "В превод",
+      "version": "1.0-beta",
       "order": 15,
       "image": "/images/efp.png",
       "page_url": "/escape-from-pripyat.html",
       "patch_url": "",
-      "exe_name": ""
+      "game_download_url": "https://www.moddb.com/mods/stalker-anomaly/downloads/stalker-anomaly-153",
+      "exe_name": "AnomalyLauncher.exe",
+      "size": "—",
+      "updated": "22.12.2026",
+      "compatibility": "EFP Team (Modpack) 4.2"
     },
     {
       "id": "gamma",
@@ -218,9 +234,13 @@
       "version": "В превод",
       "order": 16,
       "image": "/images/g.png",
-      "page_url": "https://stalker-mods.clan.su/load/s_t_a_l_k_e_r_call_of_chernobyl/vse_mody_na_s_t_a_l_k_e_r_call_of_chernobyl/g_a_m_m_a_0_9_5_repack_torrent/51-1-0-7504",
+      "page_url": "/gamma.html",
       "patch_url": "",
-      "exe_name": ""
+      "game_download_url": "https://stalker-mods.clan.su/load/s_t_a_l_k_e_r_call_of_chernobyl/vse_mody_na_s_t_a_l_k_e_r_call_of_chernobyl/g_a_m_m_a_0_9_5_repack_torrent/51-1-0-7504",
+      "exe_name": "",
+      "size": "—",
+      "updated": "19.12.2026",
+      "compatibility": "SEREGA-LUS"
     },
     {
       "id": "ns",
@@ -229,9 +249,13 @@
       "version": "В превод",
       "order": 17,
       "image": "/images/ns.png",
-      "page_url": "https://pb.wtf/game/388540/",
+      "page_url": "/narodnaya-solyanka.html",
       "patch_url": "",
-      "exe_name": ""
+      "game_download_url": "https://pb.wtf/game/388540/",
+      "exe_name": "",
+      "size": "—",
+      "updated": "19.12.2026",
+      "compatibility": "SEREGA-LUS"
     },
     {
       "id": "wot",
@@ -256,4 +280,3 @@
       "exe_name": ""
     }
   ]
-}
